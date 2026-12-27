@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌤️ Weather App</h1>
+        <p class="subtitle">Check the weather of any city</p>
+
+        <form method="POST">
+            <input
+                type="text"
+                name="city"
+                placeholder="Enter city name..."
+                required
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        {% if weather %}
+        <div class="weather-card">
+
+            <h2>{{ weather.city }}, {{ weather.country }}</h2>
+
+            <div class="temperature">
+                {{ weather.temperature }}°C
+            </div>
+
+            <p class="condition">
+                {{ weather.condition }}
+            </p>
+
+            <div class="details">
+                <div class="detail-box">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <h3>{{ weather.feels_like }}°C</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3>{{ weather.humidity }}%</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3>{{ weather.wind }} km/h</h3>
+                </div>
+            </div>
+
+        </div>
+        {% endif %}
+
+        <footer>Powered by Open-Meteo</footer>
+
+    </div>
+
+</body>
+</html>

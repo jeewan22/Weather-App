@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #07152e, #123d68);
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 22px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 32px;
+    color: #75c8ff;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #c6d9ed;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+button {
+    padding: 14px 20px;
+    background: #168cff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0066cc;
+}
+
+.weather-card {
+    padding: 25px 15px;
+    background: rgba(0, 0, 0, 0.18);
+    border-radius: 18px;
+}
+
+.weather-card h2 {
+    font-size: 23px;
+}
+
+.temperature {
+    font-size: 65px;
+    font-weight: bold;
+    color: #75c8ff;
+    margin: 15px 0;
+}
+
+.condition {
+    color: #d5eaff;
+    margin-bottom: 25px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.detail-box {
+    flex: 1;
+    min-width: 100px;
+    padding: 15px 5px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+}
+
+.detail-box span {
+    font-size: 25px;
+}
+
+.detail-box p {
+    font-size: 13px;
+    color: #c6d9ed;
+    margin: 8px 0;
+}
+
+.detail-box h3 {
+    font-size: 16px;
+}
+
+.error {
+    color: #ff8585;
+    margin: 15px 0;
+}
+
+footer {
+    margin-top: 25px;
+    color: #a9c5df;
+    font-size: 12px;
+}
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+}
